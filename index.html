@@ -4,19 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="stylesheet" href="style.css">
-    <script defer src="script.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
-
     <title>Searchify - your quick gateway to beautiful visuals</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
 </head>
 
 <body>
     <main>
 
         <header>
-            <div class="logo">Searchify</div>
+            <div class="logo">Welcome to <strong>Searchify</strong> – your one-go image search tool</div>
             <div class="theme-toggle">Switch Theme</div>
         </header>
 
@@ -25,21 +22,52 @@
                 <div class="input-wrapper">
                     <input type="text" id="input-field"
                         placeholder="Search stunning photos (e.g. dogs, mountains, cars)">
-                    <span class="search-icon"><i class="ri-search-2-line"></i></span>
+                    <span class="search-icon">
+                        <i id="search-icon" class="ri-search-2-line"></i>
+                        <div class="loader" style="display: none;"></div>
+                    </span>
                 </div>
             </div>
-
-            <div class="preview-section">
-                <span class="welcome-text">Welcome to <strong>Searchify</strong> – your one-go image search tool</span>
-                <div class="loader-part">
-                    <div class="loader"></div>
-                    <p>Getting Images for you</p>
+            <div class="featured-images" style="display: flex;">
+                <div class="category">
+                    <img
+                        src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop&q=60">
                 </div>
-                <div class="images-grid"></div>
+                <div class="category">
+                    <img
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&auto=format&fit=crop&q=60">
+                </div>
+                <div class="category">
+                    <img
+                        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&auto=format&fit=crop&q=60">
+                </div>
+
+                <div class="category">
+                    <img
+                        src="https://media.istockphoto.com/id/1476190237/photo/summer-rain-raindrops-bad-weather-depression.jpg?s=612x612&w=0&k=20&c=GUJvhhU3WVvHhJ3kU4E33fVUzICegLq1sh2msWS5kNk=">
+                </div>
+                <div class="category">
+                    <img src="https://i.pinimg.com/736x/39/c0/70/39c070ef919623f35f5a5a87ae984f68.jpg">
+                </div>
+                <div class="category">
+                    <img
+                        src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600&auto=format&fit=crop&q=60">
+                </div>
+
+                <div class="category">
+                    <img src="https://i.pinimg.com/736x/c4/32/d6/c432d694a2e2a08f705595a0861be67c.jpg">
+                </div>
+
+            </div>
+
+            <div class="searched-images">
+
             </div>
         </section>
     </main>
 
+
+    <script defer src="script.js"></script>
 </body>
 
 </html>
