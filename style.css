@@ -124,7 +124,11 @@ header {
 
 @media (max-width: 600px) {
     header {
-        padding: 20px 30px;
+        padding: 20px;
+    }
+
+    .welcome-text {
+        font-size: 18px;
     }
 
     .search-section {
@@ -137,12 +141,39 @@ header {
 
     .searched-images {
         grid-template-columns: 1fr;
+        padding: 5px 15px;
+        gap: 10px;
+    }
+
+    .searched-images img:hover {
+        transform: none;
     }
 
     .searched-images img {
         height: 220px;
     }
 
+    .featured-images {
+        padding: 0 15px;
+        gap: 5px;
+        height: 420px;
+    }
+
+    .category {
+        flex: 1.5;
+    }
+
+    .category:hover {
+        flex: 10;
+    }
+
+    .category:nth-child(1) {
+        flex: 6;
+    }
+
+    .category:nth-child(n+6) {
+        display: none;
+    }
 }
 
 @media (max-width: 992px) and (min-width: 601px) {
