@@ -16,10 +16,7 @@ body {
 header {
     height: 50px;
     width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 30px;
+    padding: 20px 30px;
     color: #111827;
 }
 
@@ -122,5 +119,38 @@ header {
 
     &:hover {
         transform: scale(1.03) rotate(2deg);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 30px;
+    }
+
+    .search-section {
+        margin: 40px 0;
+    }
+
+    .input-wrapper {
+        width: 330px;
+    }
+
+    .searched-images {
+        grid-template-columns: 1fr;
+    }
+
+    .searched-images img {
+        height: 220px;
+    }
+
+}
+
+@media (max-width: 992px) and (min-width: 601px) {
+    .searched-images {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .searched-images img {
+        height: 250px;
     }
 }
